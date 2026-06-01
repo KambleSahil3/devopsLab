@@ -1,0 +1,6 @@
+apiVersion: v2
+name: backend
+description: Production Node.js API on AWS EKS
+type: application
+version: 1.0.0
+appVersion: "1.0.0"
